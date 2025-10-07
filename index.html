@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login and signup form page</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form box">
+<h2 id="formTitle">Login</h2>
+<form id="loginform">
+<div class="input-group">
+ <input type="email" id="email" placeholder="Email" required>
+
+</div>
+<div class="input-group">
+    <input type="password" id="password" placeholder="password" required>
+</div>
+<button type="submit" class="btn">
+  Login  
+</button>
+<p class="toggle">Don't have an account? <a href="#" id="switchTosignUp">Sign Up</a>
+</p>
+</form>
+<form  id="signupForm" class="hidden">
+<div class="input-group">
+    <input type="text" id="name" placeholder="full name" required>
+</div>
+<div  class="input-group">
+<input type="email" id ="email"placeholder="Email" required>
+</div>
+<div class="input-group">
+<input type="password" id="password" placeholder="password" required>
+</div>
+<button type="submit" class="btn">
+Sign Up
+</button>
+<p class="toggle"> Already have an account? <a href="#" id="switchToLogin">Login</a></p>
+</form>
+        </div>
+
+    </div>
+  <script src="./js/scripts.js"></script>  
+</body>
+</html>
